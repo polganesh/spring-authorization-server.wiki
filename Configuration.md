@@ -71,6 +71,8 @@ security.oauth2.client.authorized-grant-types=authorization_code,refresh_token,p
 # it can be anything but for initial testing purpose and for generic nature we defined read write 
 #these are permissions
 security.oauth2.client.scope=read,write
+#generate token which is valid for 600 Seconds i.e. 10 Minutes. default is 43194 Seconds i.e.  12 hours
+security.oauth2.client.access-token-validity-seconds=600
 ```
 
 ## Add In Memory Authentication
