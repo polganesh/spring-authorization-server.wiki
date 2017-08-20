@@ -81,4 +81,8 @@ security.oauth2.client.access-token-validity-seconds=600
 
 Please refer com.gp.ServiceConfig class of this repository
 
+## Add REST Controller for end point /user
+for more information refer com.gp.ValidateUser
+
+
 
